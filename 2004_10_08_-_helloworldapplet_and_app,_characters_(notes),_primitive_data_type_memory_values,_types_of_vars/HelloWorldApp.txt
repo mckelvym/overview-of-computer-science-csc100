@@ -1,0 +1,30 @@
+- An 'L' can be appended to the end of an integer to force it into type "Long"
+- Numbers can be octal or hexidecimal as well. A leading 0 indicates an octal number.
+  A leading 0x indicates a hex number.
+- Exponents: e OR E
+
+\n Newline
+\t Tab
+\b Backspace
+\r Carriage Return
+\f Form Feed
+\' Single Quote
+\" Double Quote
+\\ Backslash
+\ddd Octal
+\xdd Hexadecimal
+\udddd Unicode Character
+
+& 		AND operator, both sides are evaluated regardless of outcome
+| 		OR operator, both sides are evaluated regardless of outcome
+^ 		XOR operator, returns true iff both operands are opposite
+<< 		Left Shift
+>> 		Right Shift
+>>> 	Zero Fill Right Shift
+-		Bitwise Complement
+<<=		Left Shift Assignment (x = x << y)
+>>=		Right Shift Assignment (x = x >> y)
+>>>=	Zero Fill Right Shift Assignment (x = x >>> y)
+x&=y	AND Assignment (x = x & y)
+x|=y	OR Assignment (x + x | y)
+x^=y	XOR Assignment (x = x ^ y)
