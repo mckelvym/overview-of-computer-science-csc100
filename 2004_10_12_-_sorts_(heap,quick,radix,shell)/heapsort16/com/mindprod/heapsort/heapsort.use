@@ -1,0 +1,13 @@
+HeapSort 1.6 - an implementation of Williams and Floyd's
+TopDown HeapSort. HeapSort is a fast internal sort written
+in Java that uses a sorting algorithm analogous to power
+stuggles for higher positions in a hierarchical bureaucracy.
+Source provided. It is faster than QuickSort, but slower
+that RadixSort. It sorts using a comparision routine you
+provide to compare two elements to be sorted. May be freely
+distributed and and used for any purpose except military.
+HeapSort 1.5 now uses java.util.Comparator by default.
+HeapSort 1.6 tidies the code a bit.
+
+
+
