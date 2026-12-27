@@ -105,9 +105,9 @@ Nine folders have a makefile. There are two types:
 
 ## Known limitations
 
-- Known limitation: `gcj` is not in GCC 7 and later. The seven `gcj` makefiles do not work with a current compiler.
-- Known limitation: the `mcs` makefile expects one `main` method, but the folder has seven.
-- Known limitation: with `javac` 17, the files in 18 folders do not compile. Some are incomplete, and some use code that `javac` 17 does not accept:
+- `gcj` is not in GCC 7 and later. The seven `gcj` makefiles do not work with a current compiler.
+- The `mcs` makefile expects one `main` method, but the folder has seven.
+- With `javac` 17, the files in 18 folders do not compile. Some are incomplete, and some use code that `javac` 17 does not accept:
 
   - [`radix_(unfinished)`](2004_09_13_-_radix_%28unfinished%29/)
   - [`text_reverse_(copying_and_pasting,_string_reversal,_tooltip_text)`](2004_10_04_-_text_reverse_%28copying_and_pasting,_string_reversal,_tooltip_text%29/)
